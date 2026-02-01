@@ -3,27 +3,8 @@
 ### 🚀 About Me
 - Frontend developer focused on **React, Next.js, and modern UI**
 - Strong foundation in **JavaScript & web fundamentals**
-- Currently **learning Backend with Node.js** and building full-stack skills
-- Passionate about clean code, performance, and real-world projects
-
----
-
-## 📈 My Stats
-<p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=YOUR_GITHUB_USERNAME&theme=gotham&show_icons=true&count_private=true&hide_border=true" width="48%" />
-  </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_GITHUB_USERNAME&theme=gotham&hide_border=true" width="48%" />
-  </a>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=onedark&no-frame=true&row=1" />
-</p>
+- Currently **learning Backend with Node.js** to become full-stack
+- Passionate about clean code, performance, and real-world problem solving
 
 ---
 
@@ -50,7 +31,7 @@
 
 ---
 
-## ⚙️ Backend (Learning & Using)
+## ⚙️ Backend (Learning)
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40"/>
@@ -60,7 +41,7 @@
 
 ---
 
-## 🛠️ Languages & Tools
+## 🛠️ Tools
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
@@ -75,10 +56,4 @@
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-</div>
-
----
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake.svg" alt="Snake animation" />
 </div>
